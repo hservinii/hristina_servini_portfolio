@@ -1,0 +1,1192 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Христина Сервини | Front-End Developer | Portfolio</title>
+    
+    <meta name="description" content="Портфолио на Христина Сервини - Front-End Developer со искуство во HTML, CSS, JavaScript, WordPress и Erasmus+ проекти. Креативен веб-дизајнер од Битола.">
+    <meta name="keywords" content="Front-End Developer, HTML, CSS, JavaScript, WordPress, Erasmus+, Portfolio, Bitola, Христина Сервини, веб дизајн">
+    <meta name="author" content="Христина Сервини">
+    <link rel="canonical" href="https://hristina-servini-portfolio.netlify.app/">
+    <link rel="icon" type="image/png" href="assets/icon.png">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Христина Сервини - Front-End Developer Portfolio">
+    <meta property="og:description" content="Портфолио на Христина Сервини - Front-End Developer со искуство во HTML, CSS, JavaScript, WordPress и Erasmus+ проекти.">
+    <meta property="og:image" content="assets/profile.png">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Христина Сервини - Front-End Developer">
+    <meta property="twitter:description" content="Портфолио на Христина Сервини - Front-End Developer">
+    <meta property="twitter:image" content="assets/profile.png">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        /* ========== ПАСТЕЛНИ БОИ СО ЦВЕТИЊА ========== */
+        :root {
+            --primary: #d99e6e;
+            --primary-dark: #b47c54;
+            --primary-light: #f0ddd2;
+            --secondary: #f3dfd4;
+            --dark: #6b4e3a;
+            --light: #fff9f7;
+            --accent: #fad5c0;
+            --accent-soft: #ffe6db;
+            --gray: #b98c6e;
+            --pastel-pink: #fff2ea;
+            --pastel-green: #f9f0e8;
+            --pastel-blue: #fff7f2;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background: var(--light);
+            position: relative;
+        }
+
+        body::before {
+            content: "🌸🌼🌷🌻🌸🌿";
+            position: fixed;
+            bottom: 20px;
+            left: 0;
+            font-size: 80px;
+            opacity: 0.1;
+            pointer-events: none;
+            z-index: 0;
+            white-space: nowrap;
+        }
+
+        body::after {
+            content: "🌼🌸🌺🌼🌸";
+            position: fixed;
+            top: 100px;
+            right: 0;
+            font-size: 100px;
+            opacity: 0.1;
+            pointer-events: none;
+            z-index: 0;
+            transform: rotate(10deg);
+        }
+        /* ========== ЛОГО СТИЛОВИ ========== */
+        .navbar-brand{display:flex;align-items:center;gap:10px;}#logo{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid white;transition:transform 0.3s ease;}#logo:hover{transform:scale(1.05);}@media (max-width:768px){#logo{width:32px;height:32px;}}
+
+        
+
+        .navbar {
+            background-color: rgba(217, 158, 110, 0.92);
+            backdrop-filter: blur(10px);
+            padding: 15px 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+        }
+
+        .navbar-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: white !important;
+        }
+
+        .nav-link {
+            color: white !important;
+            font-weight: 500;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: var(--secondary) !important;
+        }
+
+        .btn-language {
+            background: transparent;
+            border: 2px solid white;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 40px;
+            margin-left: 15px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            font-weight: 500;
+        }
+
+        .btn-language:hover {
+            background: white;
+            color: var(--primary);
+        }
+
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            color: white;
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        .hero::before {
+            content: "🌸🌸🌸";
+            position: absolute;
+            font-size: 150px;
+            bottom: -30px;
+            left: -30px;
+            opacity: 0.15;
+        }
+
+        .hero::after {
+            content: "🌼🌼🌼";
+            position: absolute;
+            font-size: 120px;
+            top: 20px;
+            right: 20px;
+            opacity: 0.15;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            margin-bottom: 20px;
+            font-size: 3rem;
+        }
+
+        .typed-text {
+            font-size: 1.5rem;
+        }
+
+        .hero-buttons .btn {
+            margin: 0 10px;
+            padding: 12px 30px;
+            border-radius: 40px;
+            transition: transform 0.3s ease;
+        }
+
+        .hero-buttons .btn:hover {
+            transform: translateY(-3px);
+        }
+
+        .btn-primary {
+            background: white;
+            color: var(--primary);
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background: white;
+            color: var(--primary-dark);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .btn-outline-light:hover {
+            background: white;
+            color: var(--primary);
+        }
+
+        section {
+            padding: 100px 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: var(--dark);
+            margin-bottom: 15px;
+        }
+
+        .underline {
+            width: 80px;
+            height: 3px;
+            background: var(--primary);
+            margin: 0 auto;
+            border-radius: 2px;
+        }
+
+        .about { background: var(--pastel-pink); }
+        .skills { background: white; }
+        .projects { background: var(--pastel-green); }
+        .erasmus { background: var(--pastel-blue); }
+        .achievements { background: white; }
+        .volunteering { background: var(--pastel-pink); }
+        .recommendation { background: linear-gradient(135deg, #fff5ed, #ffece1); }
+        .development { background: var(--pastel-green); }
+        .contact { background: var(--pastel-green); }
+
+        .about-image img {
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+            width: 100%;
+            max-width: 350px;
+            border-radius: 30px;
+            border: 4px solid var(--accent);
+        }
+
+        .about-text h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--primary);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .about-info i {
+            color: var(--primary);
+            width: 30px;
+            margin-right: 10px;
+        }
+
+        .skill-item { margin-bottom: 25px; }
+        .skill-info { display: flex; justify-content: space-between; margin-bottom: 8px; font-weight: 500; }
+        .progress { height: 10px; border-radius: 10px; background: var(--accent-soft); }
+        .progress-bar { background: linear-gradient(90deg, var(--primary), var(--primary-light)); border-radius: 10px; }
+
+        .soft-skills { display: flex; flex-wrap: wrap; gap: 10px; }
+        .soft-skill {
+            background: var(--accent-soft);
+            padding: 8px 20px;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            color: var(--primary);
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        .soft-skill:hover { background: var(--primary); color: white; transform: translateY(-2px); }
+
+        .project-card {
+            background: white;
+            border-radius: 28px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            margin-bottom: 30px;
+            height: 100%;
+            border: 1px solid var(--accent-soft);
+        }
+        .project-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        .project-image { height: 200px; background: linear-gradient(135deg, var(--primary), var(--primary-light)); display: flex; align-items: center; justify-content: center; }
+        .project-image i { font-size: 4rem; color: white; }
+        .project-content { padding: 24px; }
+        .project-content h3 { font-size: 1.3rem; margin-bottom: 10px; color: var(--dark); font-family: 'Playfair Display', serif; }
+        .project-tech { display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0; }
+        .tech-badge { background: var(--accent-soft); padding: 4px 14px; border-radius: 30px; font-size: 0.8rem; color: var(--primary); }
+
+        /* Erasmus+ картички - нов стил */
+        .erasmus-card {
+            background: white;
+            border-radius: 24px;
+            margin-bottom: 30px;
+            transition: all 0.3s ease;
+            border-left: 5px solid var(--primary);
+            height: 100%;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        .erasmus-card:hover { transform: translateX(5px); box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+        .erasmus-card .card-content {
+            padding: 20px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .erasmus-card h3 { 
+            font-size: 1.3rem; 
+            color: var(--primary); 
+            margin-bottom: 8px; 
+            font-family: 'Playfair Display', serif;
+        }
+        .erasmus-card .country { 
+            margin-bottom: 12px; 
+            color: var(--gray);
+            font-size: 0.95rem;
+        }
+        .erasmus-card .description { 
+            margin-bottom: 20px; 
+            color: var(--dark);
+            flex: 1;
+        }
+        .erasmus-card .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 10px;
+        }
+        .erasmus-card .year { 
+            display: inline-block; 
+            background: var(--primary); 
+            color: white; 
+            padding: 6px 14px; 
+            border-radius: 30px; 
+            font-size: 0.85rem; 
+            font-weight: 500;
+        }
+        .btn-youthpass {
+            background: var(--accent);
+            color: var(--dark);
+            border: none;
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-youthpass:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* Modal за приказ на слика */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.9);
+            cursor: pointer;
+        }
+        .modal-content {
+            margin: auto;
+            display: block;
+            max-width: 90%;
+            max-height: 90%;
+            width: auto;
+            height: auto;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        /* Ако сликата е портрет (повисока отколку широка) */
+        @media (min-aspect-ratio: 1/1) {
+            .modal-content {
+                max-height: 85%;
+                width: auto;
+            }
+        }
+
+        @media (max-aspect-ratio: 1/1) {
+            .modal-content {
+                max-width: 85%;
+                height: auto;
+            }
+        }
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 10000;
+        }
+        .modal-close:hover {
+            color: var(--primary);
+        }
+
+        .timeline-card {
+            background: white;
+            border-radius: 24px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-left: 4px solid var(--primary);
+        }
+
+        .goal-card {
+            background: white;
+            border-radius: 24px;
+            padding: 25px;
+            margin-bottom: 25px;
+            height: 100%;
+            transition: transform 0.3s;
+        }
+        .goal-card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
+
+        .recommendation-card {
+            background: white;
+            border-radius: 32px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+            border: 1px solid var(--accent);
+            position: relative;
+        }
+        .recommendation-card::before {
+            content: "“";
+            font-size: 80px;
+            position: absolute;
+            top: 20px;
+            left: 30px;
+            color: var(--accent);
+            font-family: serif;
+            opacity: 0.5;
+        }
+        .recommendation-card::after {
+            content: "”";
+            font-size: 80px;
+            position: absolute;
+            bottom: 20px;
+            right: 30px;
+            color: var(--accent);
+            font-family: serif;
+            opacity: 0.5;
+        }
+        .recommendation-text {
+            font-size: 1.2rem;
+            line-height: 1.7;
+            color: var(--dark);
+            font-style: italic;
+            margin-bottom: 25px;
+        }
+        .recommendation-author {
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 1.1rem;
+        }
+        .recommendation-title {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        .contact-info {
+            background: white;
+            padding: 35px;
+            border-radius: 28px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        .info-item { display: flex; align-items: center; margin-bottom: 20px; }
+        .info-item i { width: 45px; height: 45px; background: var(--accent-soft); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; color: var(--primary); margin-right: 15px; }
+        .social-links { display: flex; gap: 15px; margin-top: 25px; }
+        .social-links a { width: 40px; height: 40px; background: var(--accent-soft); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary); transition: all 0.3s ease; text-decoration: none; }
+        .social-links a:hover { background: var(--primary); color: white; transform: translateY(-3px); }
+        .contact-form .form-control { margin-bottom: 20px; padding: 12px 18px; border: 1px solid #f0dbcf; border-radius: 40px; background: white; }
+        .contact-form button { width: 100%; padding: 12px; background: var(--primary); color: white; border: none; border-radius: 40px; font-weight: 600; transition: all 0.3s ease; }
+        .contact-form button:hover { background: var(--primary-dark); transform: translateY(-2px); }
+
+        .footer { background: var(--dark); color: white; padding: 50px 0 30px; position: relative; }
+        .footer h3 { font-size: 1.2rem; margin-bottom: 20px; color: var(--accent); font-family: 'Playfair Display', serif; }
+        .footer a { color: var(--accent); text-decoration: none; }
+        .footer a:hover { color: white; }
+        .footer-bottom { text-align: center; padding-top: 30px; margin-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); }
+
+        @media (max-width: 991px) {
+            .hero-content h1 { font-size: 2rem; }
+            .typed-text { font-size: 1.2rem; }
+            section { padding: 60px 0; }
+        }
+       
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top"><div class="container-fluid"><a class="navbar-brand" href="#"><img id="logo" src="https://i.imgur.com/6jf1g3A.jpeg" alt="Hristina Servini Logo">Х. Сервини</a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="navbarNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="#home">Почетна</a></li><li class="nav-item"><a class="nav-link" href="#about">За мене</a></li><li class="nav-item"><a class="nav-link" href="#skills">Вештини</a></li><li class="nav-item"><a class="nav-link" href="#projects">Проекти</a></li><li class="nav-item"><a class="nav-link" href="#erasmus">Erasmus+</a></li><li class="nav-item"><a class="nav-link" href="#achievements">Постигнувања</a></li><li class="nav-item"><a class="nav-link" href="#volunteering">Волонтирање</a></li><li class="nav-item"><a class="nav-link" href="#recommendation">Препорака</a></li><li class="nav-item"><a class="nav-link" href="#development">Развој</a></li><li class="nav-item"><a class="nav-link" href="#goals">Цели</a></li><li class="nav-item"><a class="nav-link" href="#contact">Контакт</a></li><li class="nav-item"><button id="languageBtn" class="btn-language"><i class="fas fa-globe"></i> ENG </button></li></ul></div></div></nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Христина Сервини</h1>
+                <p class="typed-text" id="typed-text"></p>
+                <p class="mt-3">Front-End Developer | Креативен веб-дизајнер | Erasmus+ учесник</p>
+                <div class="hero-buttons mt-4">
+                    <a href="#contact" class="btn btn-primary btn-lg">Контакт</a>
+                    <a href="#projects" class="btn btn-outline-light btn-lg">Mојата работа</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>За мене</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-4 text-center">
+                    <div class="about-image">
+                        <img src="https://i.imgur.com/REZ0PbZ.jpeg" alt="Христина Сервини">
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="about-text">
+                        <h3>Front-End Developer & Креативен дизајнер</h3>
+                        <p>Јас сум мотивирана ученичка посветена на програмирање и креирање модерни веб-страни. Ме мотивира можноста да ја комбинирам технологијата со креативноста и дигиталниот маркетинг, создавајќи решенија кои се и функционални и визуелно привлечни. Мојата цел е да работам на проекти кои носат вредност и позитивно влијание.</p>
+                        <p>Моите силни страни се упорноста, креативноста, постојаното учење и желбата за напредок. Верувам дека преку труд, иновација и отвореност кон нови знаења можам да постигнам значајни резултати.</p>
+                        <div class="about-info mt-4">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <p><i class="fas fa-envelope"></i> hristina.servini@gmail.com</p>
+                                    <p><i class="fas fa-phone"></i> +389 75 557 165</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <p><i class="fas fa-map-marker-alt"></i> Битола, Македонија</p>
+                                    <p><i class="fas fa-language"></i> Македонски, англиски, германски</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2>Моите вештини</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <h3 class="mb-4">Технички вештини</h3>
+                    <div class="skill-item"><div class="skill-info"><span>HTML5</span><span>95%</span></div><div class="progress"><div class="progress-bar" style="width: 95%"></div></div></div>
+                    <div class="skill-item"><div class="skill-info"><span>CSS3 / SCSS</span><span>90%</span></div><div class="progress"><div class="progress-bar" style="width: 90%"></div></div></div>
+                    <div class="skill-item"><div class="skill-info"><span>JavaScript / jQuery</span><span>85%</span></div><div class="progress"><div class="progress-bar" style="width: 85%"></div></div></div>
+                    <div class="skill-item"><div class="skill-info"><span>Bootstrap</span><span>90%</span></div><div class="progress"><div class="progress-bar" style="width: 90%"></div></div></div>
+                    <div class="skill-item"><div class="skill-info"><span>WordPress</span><span>90%</span></div><div class="progress"><div class="progress-bar" style="width: 85%"></div></div></div>
+                </div>
+                <div class="col-lg-6">
+                    <h3 class="mb-4">Меки вештини</h3>
+                    <div class="soft-skills">
+                        <span class="soft-skill">Тимска работа</span><span class="soft-skill">Креативност</span>
+                        <span class="soft-skill">Решавање проблеми</span><span class="soft-skill">Комуникација</span>
+                        <span class="soft-skill">Аналитичко размислување</span><span class="soft-skill">Организациски вештини</span>
+                        <span class="soft-skill">Адаптивност</span><span class="soft-skill">Внимание на детали</span>
+                    </div>
+                    <div class="languages mt-4">
+                        <h3 class="mb-3">Јазици</h3>
+                        <div class="skill-item"><div class="skill-info"><span>Македонски (мајчин)</span><span>100%</span></div><div class="progress"><div class="progress-bar" style="width: 100%"></div></div></div>
+                        <div class="skill-item"><div class="skill-info"><span>Англиски (C1)</span><span>90%</span></div><div class="progress"><div class="progress-bar" style="width: 90%"></div></div></div>
+                        <div class="skill-item"><div class="skill-info"><span>Германски (B1)</span><span>65%</span></div><div class="progress"><div class="progress-bar" style="width: 65%"></div></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section id="projects" class="projects">
+    <div class="container">
+        <div class="section-header">
+            <h2>Мои проекти</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://content.api.news/v3/images/bin/247f9a5eb248d170a565c5850090685e" alt="Веб-страница за автомобили" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="project-content">
+                        <h3>Веб-страница за автомобили</h3>
+                        <p>Модерна responsive веб-страница за приказ на автомобили со интерактивни елементи и модерен дизајн.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">HTML5</span>
+                            <span class="tech-badge">CSS3</span>
+                            <span class="tech-badge">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://www.mistersito.com/wp-content/uploads/2024/03/Che-cosa-si-puo-fare-con-WordPress.jpg" alt="WordPress Project - Javen" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="project-content">
+                        <h3>WordPress Project - Javen</h3>
+                        <p>Завршен проект од курсот во Javen Advertising - целосно функционален WordPress сајт со custom тема.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">WordPress</span>
+                            <span class="tech-badge">PHP</span>
+                            <span class="tech-badge">CSS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="erasmus" class="erasmus">
+        <div class="container">
+            <div class="section-header">
+                <h2>Erasmus+ Искуства</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="row" id="erasmus-container"></div>
+        </div>
+    </section>
+
+    <section id="achievements" class="achievements">
+    <div class="container">
+        <div class="section-header">
+            <h2>Постигнувања и награди</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://i.imgur.com/ARe27oB.jpeg" alt="Регионален натпревар по германски јазик" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="project-content">
+                        <h3>🏆 Прво место - регионален натпревар по германски јазик</h3>
+                        <p>Прво место на регионалниот натпревар по германски јазик, покажувајќи одлична јазична компетенција.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://i.imgur.com/W6eK4fG.jpeg" alt="Сертификат" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="project-content">
+                        <h3>📚 Одличен успех 5.0</h3>
+                        <p>Континуиран одличен успех (просек 5.0) во текот на целото средно образование.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mt-4">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://i.imgur.com/qVoaXux.jpeg" alt="ПАНДА ЛАБС - Струга" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="project-content">
+                        <h3>🐼 ПАНДА ЛАБС - Струга, Македонија (2023)</h3>
+                        <p>Учество на проект за претприемнички вештини „Камп на иновации“.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mt-4">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://i.imgur.com/Gebln1s.jpeg" alt="Јавен Адвертајзинг - Битола" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="project-content">
+                        <h3>🏆 Јавен Адвертајзинг - Битола (2023)</h3>
+                        <p>Завршен Front-End Developer курс во Javen Advertising - HTML, CSS, SCSS, Bootstrap, WordPress, JavaScript, jQuery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="volunteering" class="volunteering">
+        <div class="container">
+            <div class="section-header">
+                <h2>🤝 Волонтерско искуство</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="row">
+                <div class="col-md-6"><div class="timeline-card"><i class="fas fa-hands-helping" style="font-size: 2rem; color: var(--primary);"></i><h3 class="mt-2">Интеракт клуб Битола (Ротари клуб)</h3><p>Активен член и организатор на хуманитарни настани. Организирање на акции за собирање помош, хуманитарни базари и едукативни работилници за млади.</p></div></div>
+                <div class="col-md-6"><div class="timeline-card"><i class="fas fa-globe" style="font-size: 2rem; color: var(--primary);"></i><h3 class="mt-2">Sfera International - Волонтер</h3><p>Лидер и учесник во 8 меѓународни проекти низ Европа. Активно учество во локални настани во Битола, промоција на младинска активација и неформално образование.</p></div></div>
+                <div class="col-md-6 mt-3"><div class="timeline-card"><i class="fas fa-school" style="font-size: 2rem; color: var(--primary);"></i><h3 class="mt-2">Училишни активности</h3><p>Учество во бројни работилници, водење на училишни патронати, организација на настани и промоција на училишни вредности.</p></div></div>
+                <div class="col-md-6 mt-3"><div class="timeline-card"><i class="fas fa-laptop-code" style="font-size: 2rem; color: var(--primary);"></i><h3 class="mt-2">Практиканства</h3><p>Front-End практикант во INNOVIO. <br> Учесник во PLAY YET - проект фокусиран на едукативни активности и работилници за личен развој, креативност и стекнување нови вештини кај младите преку тимска работа и активно учество во заедницата.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="recommendation" class="recommendation">
+        <div class="container">
+            <div class="section-header">
+                <h2>📝 Препораки</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="recommendation-card">
+                        <p class="recommendation-text">Христина Сервини, ученичка во 4-10 - билингвална паралелка, е исклучително солидна и исполнителна ученичка, која секогаш пристапува кон обврските со одговорност и сериозност. Се одликува со упорност, дисциплина и организираност, што ѝ овозможува успешно да ги извршува сите задачи навремено и квалитетно. Покрај тоа, покажува почит кон наставниците и соработува одлично со соучениците, придонесувајќи за позитивна атмосфера во одделението.</p>
+                        <div class="recommendation-author">— Кики Младенова</div>
+                        <div class="recommendation-title">Класен раководител, СОУ „Таки Даскало“ - Битола</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="recommendation-card">
+                        <p class="recommendation-text">Ученичката Христина Сервини е ученик со изразена надареност по математика, одлично логичко размислување, брзо решавање на проблеми и голема посветеност. Убедена сум дека ќе продолжи да постигнува одлични резултати. </p>
+                        <div class="recommendation-author">— Оливера Талевска</div>
+                        <div class="recommendation-title">Професор по математика, СОУ „Таки Даскало“ - Битола</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="development" class="development">
+        <div class="container">
+            <div class="section-header">
+                <h2>📖 План за развој</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="row">
+                <div class="col-md-6"><div class="goal-card"><i class="fas fa-graduation-cap" style="font-size: 2rem; color: var(--primary);"></i><h3 class="mt-2">Курсеви и обуки</h3><p>Покрај факултетот за програмирање, ќе посетувам онлајн курсеви (за програмирање,дигитален маркетинг...) за да ги проширам моите вештини.</p></div></div>
+                <div class="col-md-6"><div class="goal-card"><i class="fas fa-certificate" style="font-size: 2rem; color: var(--primary);"></i><h3 class="mt-2">Јазични сертификати</h3><p>Планирам да стекнам меѓународно признат сертификат, кој ќе ми овозможи полесна комуникација и учество во меѓународни програми и компании.</p></div></div>
+                <div class="col-md-6 mt-3"><div class="goal-card"><i class="fas fa-chalkboard-user" style="font-size: 2rem; color: var(--primary);"></i><h3 class="mt-2">Менторство и работа со професионалци</h3><p>Ќе барам можности за пракса во програмерски компании каде ќе работам со искусни програмери и ќе учам од нив. Дополнително, ќе се обидам да најдам ментор кој ќе ме насочува во мојот професионален развој.</p></div></div>
+                <div class="col-md-6 mt-3"><div class="goal-card"><i class="fas fa-microphone-alt" style="font-size: 2rem; color: var(--primary);"></i><h3 class="mt-2">Натпревари и конференции</h3><p>Планирам активно да учествувам на ИТ натпревари, хакатони и конференции за да стекнам искуство, да градам контакти и да ги следам најновите трендови во индустријата. Учество во студентски активности и Erasmus+ програми за меѓународно искуство.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="goals" class="achievements">
+        <div class="container">
+            <div class="section-header">
+                <h2>🎯 Кариерни цели (SMART)</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="row">
+                <div class="col-md-4"><div class="goal-card"><h3 style="color: var(--primary);">📌 Краткорочни (1-2 год)</h3><ul><li>Запишување на факултет за програмирање</li><li>Проширување и усовршување на знаења од областа на back-end</li><li>Пракса во програмерска компанија</li><li>Активно вклучување во студентски организации и проекти</li></ul></div></div>
+                <div class="col-md-4"><div class="goal-card"><h3 style="color: var(--primary);">🎯 Среднорочни (3-5 год)</h3><ul><li>Дипломирање на факултет за информатички науки</li><li>Учество во 3-4 Erasmus+ размени од факултет</li><li>Портфолио со 5-8 реални веб-проекти</li><li>Платена работа како developer</li></ul></div></div>
+                <div class="col-md-4"><div class="goal-card"><h3 style="color: var(--primary);">🚀 Долгорочни (5-10 год)</h3><ul><li>Искусен програмер, тим лидер и менаџер со стабилна кариера</li><li>Работа на големи професионални проекти во меѓународна компанија</li><li>Континуирано усовршување и следење на нови технологии</li><li>Креативни и иновативни дигитални решенија кои решаваат реални проблеми</li></ul></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Контактирај ме</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="row">
+                <div class="col-lg-5">
+                    <div class="contact-info">
+                        <h3>🌸 Ајде да работиме заедно!</h3>
+                        <p>Доколку имате прашања или сакате да работиме на некој проект, слободно контактирајте ме.</p>
+                        <div class="info-item"><i class="fas fa-envelope"></i><div><strong>Email</strong><br>hristina.servini@gmail.com</div></div>
+                        <div class="info-item"><i class="fas fa-phone"></i><div><strong>Телефон</strong><br>+389 75 557 165</div></div>
+                        <div class="info-item"><i class="fas fa-map-marker-alt"></i><div><strong>Локација</strong><br>Битола, Македонија</div></div>
+                        <div class="social-links"><a target="_blank" href="https://www.linkedin.com/in/hristina-servini-000301400/"><i class="fab fa-linkedin-in"></i></a><a target="_blank" href="https://www.instagram.com/hservinii/"><i class="fab fa-instagram"></i></a></div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <form class="contact-form" id="contactForm">
+                        <div class="row"><div class="col-md-6"><input type="text" class="form-control" id="nameInput" placeholder="Вашето име" required></div><div class="col-md-6"><input type="email" class="form-control" id="emailInput" placeholder="Вашата е-пошта" required></div></div>
+                        <input type="text" class="form-control" id="subjectInput" placeholder="Предмет">
+                        <textarea class="form-control" id="messageInput" rows="5" placeholder="Вашата порака"></textarea>
+                        <button type="submit" class="btn btn-primary">Испрати порака</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6"><h3>🌸 Христина Сервини</h3><p>Front-End Developer кој креира модерни и функционални веб-решенија.</p></div>
+                <div class="col-md-3"><h3>Брзи линкови</h3><ul class="list-unstyled"><li><a href="#home">Почетна</a></li><li><a href="#about">За мене</a></li><li><a href="#skills">Вештини</a></li><li><a href="#projects">Проекти</a></li></ul></div>
+                <div class="col-md-3"><h3>Контакт</h3><p><i class="fas fa-envelope"></i> hristina.servini@gmail.com</p><p><i class="fas fa-phone"></i> +389 75 557 165</p></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 Христина Сервини. Сите права се задржани.</p><p>Изработено со <i class="fas fa-heart" style="color: #f0a3b0;"></i> за Образовно рандеву 2026 🌸</p></div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const erasmusData = [
+            { name: "SPORTIFY", country: "Бугарија", year: "2023", desc: "Спорт и здрав начин на живот", youthpass: "https://i.imgur.com/BYhVTnw.jpeg" },
+            { name: "Journey towards a Healthy life", country: "Романија", year: "2024", desc: "Здравје и благосостојба", youthpass: "https://i.imgur.com/zndVGm1.jpeg" },
+            { name: "(IN) JUSTICE 4ALL", country: "Малта", year: "2024", desc: "Правда и човекови права", youthpass: "https://i.imgur.com/dXlxPso.jpeg" },
+            { name: "My yEuth story 1.0", country: "Бугарија", year: "2025", desc: "Младинска приказна", youthpass: "https://i.imgur.com/Cr22n3Q.jpeg" },
+            { name: "SYNERGY 2", country: "Латвија", year: "2025", desc: "Соработка и тимска работа", youthpass: "https://i.imgur.com/6DYOnS5.jpeg" },
+            { name: "Building a future", country: "Шпанија", year: "2025", desc: "Градење на иднината", youthpass: "https://i.imgur.com/hRkge2Q.jpeg" },
+            { name: "RECONNECT WITH NATURE", country: "Германија", year: "2025", desc: "Природа и одржливост", youthpass: "https://i.imgur.com/7RZ4TDE.jpeg" },
+            { name: "LET'S TASSELLATE!", country: "Италија", year: "2026", desc: "Креативност и иновација", youthpass: "https://i.imgur.com/GK2iLms.jpeg" }
+        ];
+
+        // Преводен речник
+        const translations = {
+            mk: {
+                nav: ["Почетна", "За мене", "Вештини", "Проекти", "Erasmus+", "Постигнувања", "Волонтирање", "Препорака", "Развој", "Цели", "Контакт"],
+                hero: ["Front-End Developer | Креативен веб-дизајнер | Erasmus+ учесник", "Контактирај ме", "Мојата работа"],
+                about: { title: "За мене", subtitle: "Front-End Developer & Креативен дизајнер", text1: "Јас сум мотивирана ученичка посветена на програмирање и креирање модерни веб-страни. Ме мотивира можноста да ја комбинирам технологијата со креативноста и дигиталниот маркетинг, создавајќи решенија кои се и функционални и визуелно привлечни. Мојата цел е да работам на проекти кои носат вредност и позитивно влијание.", text2: "Моите силни страни се упорноста, креативноста, постојаното учење и желбата за напредок. Верувам дека преку труд, иновација и отвореност кон нови знаења можам да постигнам значајни резултати.", email: "Е-пошта", phone: "Телефон", location: "Локација", languages: "Македонски, англиски, германски" },
+                skills: { title: "Моите вештини", tech: "Технички вештини", soft: "Меки вештини", languages: "Јазици", mkd: "Македонски (мајчин)", eng: "Англиски (C1)", ger: "Германски (B1)", softList: ["Тимска работа", "Креативност", "Решавање проблеми", "Комуникација", "Аналитичко размислување", "Организациски вештини", "Адаптивност", "Внимание на детали"] },
+                projects: { title: "Мои проекти", car: "Веб-страница за автомобили", carDesc: "Модерна responsive веб-страница за приказ на автомобили со интерактивни елементи и модерен дизајн.", wp: "WordPress Project - Javen", wpDesc: "Завршен проект од курсот во Javen Advertising - целосно функционален WordPress сајт со custom тема." },
+                erasmus: { title: "Erasmus+ Искуства" },
+                achievements: { title: "Постигнувања и награди", ach1: "🏆 Прво место - регионален натпревар по германски јазик", ach1Desc: "Прво место на регионалниот натпревар по германски јазик, покажувајќи одлична јазична компетенција.", ach2: "📚 Одличен успех 5.0", ach2Desc: "Континуиран одличен успех (просек 5.0) во текот на целото средно образование.", ach3: "🐼 ПАНДА ЛАБС - Струга, Македонија (2023)", ach3Desc: "Учество на проект за претприемнички вештини „Камп на иновации“.", ach4: "🏆 Јавен Адвертајзинг - Битола (2023)", ach4Desc: "Завршен Front-End Developer курс во Javen Advertising - HTML, CSS, SCSS, Bootstrap, WordPress, JavaScript, jQuery." },
+                volunteering: { title: "🤝 Волонтерско искуство", v1title: "Интеракт клуб Битола (Ротари клуб)", v1desc: "Активен член и организатор на хуманитарни настани. Организирање на акции за собирање помош, хуманитарни базари и едукативни работилници за млади.", v2title: "Sfera International - Волонтер", v2desc: "Лидер и учесник во 8 меѓународни проекти низ Европа. Активно учество во локални настани во Битола, промоција на младинска активација и неформално образование.", v3title: "Училишни активности", v3desc: "Учество во бројни работилници, водење на училишни патронати, организација на настани и промоција на училишни вредности.", v4title: "Практиканства", v4desc: "Front-End практикант во INNOVIO. Учесник во PLAY YET - проект фокусиран на едукативни активности и работилници за личен развој, креативност и стекнување нови вештини кај младите преку тимска работа и активно учество во заедницата." },
+                recommendation: { title: "📝 Препораки", rec1text: "Христина Сервини, ученичка во 4-10 - билингвална паралелка, е исклучително солидна и исполнителна ученичка, која секогаш пристапува кон обврските со одговорност и сериозност. Се одликува со упорност, дисциплина и организираност, што ѝ овозможува успешно да ги извршува сите задачи навремено и квалитетно. Покрај тоа, покажува почит кон наставниците и соработува одлично со соучениците, придонесувајќи за позитивна атмосфера во одделението.", rec1author: "Кики Младенова", rec1title: "Класен раководител, СОУ „Таки Даскало“ - Битола", rec2text: "Ученичката Христина Сервини е ученик со изразена надареност по математика, одлично логичко размислување, брзо решавање на проблеми и голема посветеност. Убедена сум дека ќе продолжи да постигнува одлични резултати.", rec2author: "Оливера Талевска", rec2title: "Професор по математика, СОУ „Таки Даскало“ - Битола" },
+                development: { title: "📖 План за развој", dev1title: "Курсеви и обуки", dev1desc: "Покрај факултетот за програмирање, ќе посетувам онлајн курсеви (за програмирање, дигитален маркетинг...) за да ги проширам моите вештини.", dev2title: "Јазични сертификати", dev2desc: "Планирам да стекнам меѓународно признат сертификат, кој ќе ми овозможи полесна комуникација и учество во меѓународни програми и компании.", dev3title: "Менторство и работа со професионалци", dev3desc: "Ќе барам можности за пракса во програмерски компании каде ќе работам со искусни програмери и ќе учам од нив. Дополнително, ќе се обидам да најдам ментор кој ќе ме насочува во мојот професионален развој.", dev4title: "Натпревари и конференции", dev4desc: "Планирам активно да учествувам на ИТ натпревари, хакатони и конференции за да стекнам искуство, да градам контакти и да ги следам најновите трендови во индустријата. Учество во студентски активности и Erasmus+ програми за меѓународно искуство." },
+                goals: { title: "🎯 Кариерни цели (SMART)", goal1title: "📌 Краткорочни (1-2 год)", goal1list: ["Запишување на факултет за програмирање", "Проширување и усовршување на знаења од областа на back-end", "Пракса во програмерска компанија", "Активно вклучување во студентски организации и проекти"], goal2title: "🎯 Среднорочни (3-5 год)", goal2list: ["Дипломирање на факултет за информатички науки", "Учество во 3-4 Erasmus+ размени од факултет", "Портфолио со 5-8 реални веб-проекти", "Платена работа како developer"], goal3title: "🚀 Долгорочни (5-10 год)", goal3list: ["Искусен програмер, тим лидер и менаџер со стабилна кариера", "Работа на големи професионални проекти во меѓународна компанија", "Континуирано усовршување и следење на нови технологии", "Креативни и иновативни дигитални решенија кои решаваат реални проблеми"] },
+                contact: { title: "Контактирај ме", subtitle: "🌸 Ајде да работиме заедно!", text: "Доколку имате прашања или сакате да работиме на некој проект, слободно контактирајте ме.", name: "Вашето име", email: "Вашата е-пошта", subject: "Предмет", message: "Вашата порака", button: "Испрати порака" },
+                footer: { title: "🌸 Христина Сервини", desc: "Front-End Developer кој креира модерни и функционални веб-решенија.", links: "Брзи линкови", home: "Почетна", about: "За мене", skills: "Вештини", projects: "Проекти", contact: "Контакт", copyright: "Сите права се задржани.", made: "Изработено со", for: "за Образовно рандеву 2026" }
+            },
+            en: {
+                nav: ["Home", "About", "Skills", "Projects", "Erasmus+", "Achievements", "Volunteering", "Recommendation", "Development", "Goals", "Contact"],
+                hero: ["Front-End Developer | Creative Web Designer | Erasmus+ Participant", "Contact Me", "My Work"],
+                about: { title: "About Me", subtitle: "Front-End Developer & Creative Designer", text1: "I am a motivated student dedicated to programming and creating modern websites. I am motivated by the opportunity to combine technology with creativity and digital marketing, creating solutions that are both functional and visually appealing. My goal is to work on projects that bring value and positive impact.", text2: "My strengths are perseverance, creativity, continuous learning and desire for progress. I believe that through hard work, innovation and openness to new knowledge I can achieve significant results.", email: "Email", phone: "Phone", location: "Location", languages: "Macedonian, English, German" },
+                skills: { title: "My Skills", tech: "Technical Skills", soft: "Soft Skills", languages: "Languages", mkd: "Macedonian (native)", eng: "English (C1)", ger: "German (B1)", softList: ["Teamwork", "Creativity", "Problem Solving", "Communication", "Analytical Thinking", "Organizational Skills", "Adaptability", "Attention to Detail"] },
+                projects: { title: "My Projects", car: "Car Website", carDesc: "Modern responsive website for displaying cars with interactive elements and modern design.", wp: "WordPress Project - Javen", wpDesc: "Final project from the Javen Advertising course - fully functional WordPress site with custom theme." },
+                erasmus: { title: "Erasmus+ Experiences" },
+                achievements: { title: "Achievements & Awards", ach1: "🏆 1st Place - Regional German Language Competition", ach1Desc: "First place at the regional German language competition, demonstrating excellent language competence.", ach2: "📚 Excellent Achievement 5.0", ach2Desc: "Consistent excellent achievement (average 5.0) throughout secondary education.", ach3: "🐼 PANDA LABS - Struga, Macedonia (2023)", ach3Desc: "Participation in an entrepreneurial skills project 'Innovation Camp'.", ach4: "🏆 Javen Advertising - Bitola (2023)", ach4Desc: "Completed Front-End Developer course at Javen Advertising - HTML, CSS, SCSS, Bootstrap, WordPress, JavaScript, jQuery." },
+                volunteering: { title: "🤝 Volunteering Experience", v1title: "Interact Club Bitola (Rotary Club)", v1desc: "Active member and organizer of humanitarian events. Organizing aid collection campaigns, charity bazaars and educational workshops for youth.", v2title: "Sfera International - Volunteer", v2desc: "Leader and participant in 8 international projects across Europe. Active participation in local events in Bitola, promotion of youth activation and non-formal education.", v3title: "School Activities", v3desc: "Participation in numerous workshops, leading school events, organizing events and promoting school values.", v4title: "Internships", v4desc: "Front-End intern at INNOVIO. Participant in PLAY YET - a project focused on educational activities and workshops for personal development, creativity and acquiring new skills among youth through teamwork and active community participation." },
+                recommendation: { title: "📝 Recommendations", rec1text: "Hristina Servini, a student in class 4-10 - bilingual section, is an exceptionally solid and diligent student who always approaches her responsibilities with responsibility and seriousness. She is characterized by perseverance, discipline and organization, which enables her to successfully complete all tasks on time and with quality. In addition, she shows respect towards teachers and collaborates excellently with classmates, contributing to a positive atmosphere in the class.", rec1author: "Kiki Mladenova", rec1title: "Class Teacher, SOU 'Taki Daskalo' - Bitola", rec2text: "Student Hristina Servini is a student with exceptional talent in mathematics, excellent logical thinking, quick problem-solving skills and great dedication. I am convinced that she will continue to achieve excellent results.", rec2author: "Olivera Talevska", rec2title: "Mathematics Professor, SOU 'Taki Daskalo' - Bitola" },
+                development: { title: "📖 Development Plan", dev1title: "Courses & Training", dev1desc: "In addition to my university studies in programming, I will take online courses (programming, digital marketing...) to expand my skills.", dev2title: "Language Certificates", dev2desc: "I plan to obtain an internationally recognized certificate, which will enable easier communication and participation in international programs and companies.", dev3title: "Mentorship & Working with Professionals", dev3desc: "I will seek internship opportunities in programming companies where I will work with experienced programmers and learn from them. Additionally, I will try to find a mentor who will guide me in my professional development.", dev4title: "Competitions & Conferences", dev4desc: "I plan to actively participate in IT competitions, hackathons and conferences to gain experience, build contacts and follow the latest trends in the industry. Participation in student activities and Erasmus+ programs for international experience." },
+                goals: { title: "🎯 Career Goals (SMART)", goal1title: "📌 Short-term (1-2 years)", goal1list: ["Enrollment in a programming faculty", "Expanding and improving back-end knowledge", "Internship in a programming company", "Active involvement in student organizations and projects"], goal2title: "🎯 Medium-term (3-5 years)", goal2list: ["Graduation from the Faculty of Computer Science", "Participation in 3-4 Erasmus+ exchanges from university", "Portfolio with 5-8 real web projects", "Paid job as a developer"], goal3title: "🚀 Long-term (5-10 years)", goal3list: ["Experienced programmer, team leader and manager with a stable career", "Working on large professional projects in an international company", "Continuous improvement and following new technologies", "Creative and innovative digital solutions that solve real problems"] },
+                contact: { title: "Contact Me", subtitle: "🌸 Let's work together!", text: "If you have any questions or want to work on a project, feel free to contact me.", name: "Your Name", email: "Your Email", subject: "Subject", message: "Your Message", button: "Send Message" },
+                footer: { title: "🌸 Hristina Servini", desc: "Front-End Developer creating modern and functional web solutions.", links: "Quick Links", home: "Home", about: "About", skills: "Skills", projects: "Projects", contact: "Contact", copyright: "All rights reserved.", made: "Made with", for: "for Educational Rendezvous 2026" }
+            }
+        };
+
+        let currentLang = 'mk';
+
+        function translatePage() {
+            const t = translations[currentLang];
+            
+            // Навигација
+            document.querySelectorAll('.navbar-nav .nav-link').forEach((link, i) => {
+                if (i < t.nav.length) link.textContent = t.nav[i];
+            });
+            
+            // Hero секција
+            document.querySelector('.hero-content p.mt-3').textContent = t.hero[0];
+            document.querySelector('.hero-buttons .btn-primary').textContent = t.hero[1];
+            document.querySelector('.hero-buttons .btn-outline-light').textContent = t.hero[2];
+            
+            // About секција
+            document.querySelector('#about .section-header h2').textContent = t.about.title;
+            document.querySelector('#about .about-text h3').textContent = t.about.subtitle;
+            const aboutPs = document.querySelectorAll('#about .about-text p');
+            aboutPs[0].textContent = t.about.text1;
+            aboutPs[1].textContent = t.about.text2;
+            
+            const aboutInfoItems = document.querySelectorAll('#about .about-info .col-md-6 p');
+            aboutInfoItems[0].innerHTML = `<i class="fas fa-envelope"></i> ${t.about.email}<br>hristina.servini@gmail.com`;
+            aboutInfoItems[1].innerHTML = `<i class="fas fa-phone"></i> ${t.about.phone}<br>+389 75 557 165`;
+            aboutInfoItems[2].innerHTML = `<i class="fas fa-map-marker-alt"></i> ${t.about.location}<br>Битола, Македонија`;
+            aboutInfoItems[3].innerHTML = `<i class="fas fa-language"></i> ${t.about.languages}`;
+            
+            // Skills секција
+            document.querySelector('#skills .section-header h2').textContent = t.skills.title;
+            const skillsTitles = document.querySelectorAll('#skills .col-lg-6 > h3');
+            if (skillsTitles[0]) skillsTitles[0].textContent = t.skills.tech;
+            if (skillsTitles[1]) skillsTitles[1].textContent = t.skills.soft;
+            document.querySelector('#skills .languages h3').textContent = t.skills.languages;
+            
+            const langItems = document.querySelectorAll('#skills .languages .skill-info span');
+            if (langItems[0]) langItems[0].innerHTML = t.skills.mkd;
+            if (langItems[2]) langItems[2].innerHTML = t.skills.eng;
+            if (langItems[4]) langItems[4].innerHTML = t.skills.ger;
+            
+            // Soft skills - динамичко пополнување
+            const softSkillsContainer = document.querySelector('#skills .soft-skills');
+            if (softSkillsContainer) {
+                softSkillsContainer.innerHTML = t.skills.softList.map(skill => `<span class="soft-skill">${skill}</span>`).join('');
+            }
+            
+            // Projects секција
+            document.querySelector('#projects .section-header h2').textContent = t.projects.title;
+            const projectTitles = document.querySelectorAll('#projects .project-content h3');
+            const projectDescs = document.querySelectorAll('#projects .project-content p');
+            if (projectTitles[0]) projectTitles[0].textContent = t.projects.car;
+            if (projectDescs[0]) projectDescs[0].textContent = t.projects.carDesc;
+            if (projectTitles[1]) projectTitles[1].textContent = t.projects.wp;
+            if (projectDescs[1]) projectDescs[1].textContent = t.projects.wpDesc;
+            
+            // Erasmus секција
+            document.querySelector('#erasmus .section-header h2').textContent = t.erasmus.title;
+            
+            // Achievements секција
+            document.querySelector('#achievements .section-header h2').textContent = t.achievements.title;
+            const achTitles = document.querySelectorAll('#achievements .project-content h3');
+            const achDescs = document.querySelectorAll('#achievements .project-content p');
+            if (achTitles[0]) achTitles[0].innerHTML = t.achievements.ach1;
+            if (achDescs[0]) achDescs[0].textContent = t.achievements.ach1Desc;
+            if (achTitles[1]) achTitles[1].innerHTML = t.achievements.ach2;
+            if (achDescs[1]) achDescs[1].textContent = t.achievements.ach2Desc;
+            if (achTitles[2]) achTitles[2].innerHTML = t.achievements.ach3;
+            if (achDescs[2]) achDescs[2].textContent = t.achievements.ach3Desc;
+            if (achTitles[3]) achTitles[3].innerHTML = t.achievements.ach4;
+            if (achDescs[3]) achDescs[3].textContent = t.achievements.ach4Desc;
+            
+            // Volunteering секција
+            document.querySelector('#volunteering .section-header h2').textContent = t.volunteering.title;
+            const vTitles = document.querySelectorAll('#volunteering .timeline-card h3');
+            const vDescs = document.querySelectorAll('#volunteering .timeline-card p');
+            if (vTitles[0]) vTitles[0].innerHTML = t.volunteering.v1title;
+            if (vDescs[0]) vDescs[0].textContent = t.volunteering.v1desc;
+            if (vTitles[1]) vTitles[1].innerHTML = t.volunteering.v2title;
+            if (vDescs[1]) vDescs[1].textContent = t.volunteering.v2desc;
+            if (vTitles[2]) vTitles[2].innerHTML = t.volunteering.v3title;
+            if (vDescs[2]) vDescs[2].textContent = t.volunteering.v3desc;
+            if (vTitles[3]) vTitles[3].innerHTML = t.volunteering.v4title;
+            if (vDescs[3]) vDescs[3].innerHTML = t.volunteering.v4desc;
+            
+            // Recommendation секција
+            document.querySelector('#recommendation .section-header h2').textContent = t.recommendation.title;
+            const recTexts = document.querySelectorAll('#recommendation .recommendation-text');
+            const recAuthors = document.querySelectorAll('#recommendation .recommendation-author');
+            const recTitles = document.querySelectorAll('#recommendation .recommendation-title');
+            if (recTexts[0]) recTexts[0].textContent = t.recommendation.rec1text;
+            if (recAuthors[0]) recAuthors[0].innerHTML = `— ${t.recommendation.rec1author}`;
+            if (recTitles[0]) recTitles[0].textContent = t.recommendation.rec1title;
+            if (recTexts[1]) recTexts[1].textContent = t.recommendation.rec2text;
+            if (recAuthors[1]) recAuthors[1].innerHTML = `— ${t.recommendation.rec2author}`;
+            if (recTitles[1]) recTitles[1].textContent = t.recommendation.rec2title;
+            
+            // Development секција
+            document.querySelector('#development .section-header h2').textContent = t.development.title;
+            const devTitles = document.querySelectorAll('#development .goal-card h3');
+            const devDescs = document.querySelectorAll('#development .goal-card p');
+            if (devTitles[0]) devTitles[0].innerHTML = t.development.dev1title;
+            if (devDescs[0]) devDescs[0].textContent = t.development.dev1desc;
+            if (devTitles[1]) devTitles[1].innerHTML = t.development.dev2title;
+            if (devDescs[1]) devDescs[1].textContent = t.development.dev2desc;
+            if (devTitles[2]) devTitles[2].innerHTML = t.development.dev3title;
+            if (devDescs[2]) devDescs[2].textContent = t.development.dev3desc;
+            if (devTitles[3]) devTitles[3].innerHTML = t.development.dev4title;
+            if (devDescs[3]) devDescs[3].textContent = t.development.dev4desc;
+            
+            // Goals секција
+            document.querySelector('#goals .section-header h2').textContent = t.goals.title;
+            const goalTitles = document.querySelectorAll('#goals .goal-card h3');
+            const goalLists = document.querySelectorAll('#goals .goal-card ul');
+            if (goalTitles[0]) goalTitles[0].innerHTML = t.goals.goal1title;
+            if (goalLists[0]) goalLists[0].innerHTML = t.goals.goal1list.map(item => `<li>${item}</li>`).join('');
+            if (goalTitles[1]) goalTitles[1].innerHTML = t.goals.goal2title;
+            if (goalLists[1]) goalLists[1].innerHTML = t.goals.goal2list.map(item => `<li>${item}</li>`).join('');
+            if (goalTitles[2]) goalTitles[2].innerHTML = t.goals.goal3title;
+            if (goalLists[2]) goalLists[2].innerHTML = t.goals.goal3list.map(item => `<li>${item}</li>`).join('');
+            
+            // Contact секција
+            document.querySelector('#contact .section-header h2').textContent = t.contact.title;
+            document.querySelector('#contact .contact-info h3').textContent = t.contact.subtitle;
+            document.querySelector('#contact .contact-info > p').textContent = t.contact.text;
+            document.querySelector('#nameInput').placeholder = t.contact.name;
+            document.querySelector('#emailInput').placeholder = t.contact.email;
+            document.querySelector('#subjectInput').placeholder = t.contact.subject;
+            document.querySelector('#messageInput').placeholder = t.contact.message;
+            document.querySelector('#contactForm button').textContent = t.contact.button;
+            
+            // Footer
+            document.querySelector('.footer .col-md-6 h3').innerHTML = t.footer.title;
+            document.querySelector('.footer .col-md-6 p').textContent = t.footer.desc;
+            document.querySelector('.footer .col-md-3 h3').innerHTML = t.footer.links;
+            const footerLinks = document.querySelectorAll('.footer .col-md-3 ul li a');
+            if (footerLinks[0]) footerLinks[0].textContent = t.footer.home;
+            if (footerLinks[1]) footerLinks[1].textContent = t.footer.about;
+            if (footerLinks[2]) footerLinks[2].textContent = t.footer.skills;
+            if (footerLinks[3]) footerLinks[3].textContent = t.footer.projects;
+            document.querySelector('.footer-bottom p:first-child').innerHTML = `&copy; 2026 Христина Сервини. ${t.footer.copyright}`;
+            document.querySelector('.footer-bottom p:last-child').innerHTML = `${t.footer.made} <i class="fas fa-heart" style="color: #f0a3b0;"></i> ${t.footer.for} 🌸`;
+            
+            
+                // Превод на Erasmus картичките (опис и држава на англиски)
+            const erasmusTranslations = {
+                en: {
+                    "SPORTIFY": { country: "Bulgaria", desc: "Sport and healthy lifestyle" },
+                    "Journey towards a Healthy life": { country: "Romania", desc: "Health and well-being" },
+                    "(IN) JUSTICE 4ALL": { country: "Malta", desc: "Justice and human rights" },
+                    "My yEuth story 1.0": { country: "Bulgaria", desc: "Youth story" },
+                    "SYNERGY 2": { country: "Latvia", desc: "Collaboration and teamwork" },
+                    "Building a future": { country: "Spain", desc: "Building the future" },
+                    "RECONNECT WITH NATURE": { country: "Germany", desc: "Nature and sustainability" },
+                    "LET'S TASSELLATE!": { country: "Italy", desc: "Creativity and innovation" }
+                },
+                mk: {
+                    "SPORTIFY": { country: "Бугарија", desc: "Спорт и здрав начин на живот" },
+                    "Journey towards a Healthy life": { country: "Романија", desc: "Здравје и благосостојба" },
+                    "(IN) JUSTICE 4ALL": { country: "Малта", desc: "Правда и човекови права" },
+                    "My yEuth story 1.0": { country: "Бугарија", desc: "Младинска приказна" },
+                    "SYNERGY 2": { country: "Латвија", desc: "Соработка и тимска работа" },
+                    "Building a future": { country: "Шпанија", desc: "Градење на иднината" },
+                    "RECONNECT WITH NATURE": { country: "Германија", desc: "Природа и одржливост" },
+                    "LET'S TASSELLATE!": { country: "Италија", desc: "Креативност и иновација" }
+                }
+            };
+            
+            const erasmusCards = document.querySelectorAll('.erasmus-card');
+            erasmusCards.forEach((card, idx) => {
+                if (erasmusData[idx]) {
+                    const projectName = erasmusData[idx].name;
+                    const nameEl = card.querySelector('h3');
+                    const countryEl = card.querySelector('.country');
+                    const descEl = card.querySelector('.description');
+                    if (nameEl) nameEl.textContent = projectName;
+                    if (countryEl) countryEl.innerHTML = `<i class="fas fa-map-marker-alt"></i> ${erasmusTranslations[currentLang][projectName].country}`;
+                    if (descEl) descEl.textContent = erasmusTranslations[currentLang][projectName].desc;
+                }
+            });
+                // Contact секција
+            document.querySelector('#contact .section-header h2').textContent = t.contact.title;
+            document.querySelector('#contact .contact-info h3').textContent = t.contact.subtitle;
+            document.querySelector('#contact .contact-info > p').textContent = t.contact.text;
+            
+            const infoItems = document.querySelectorAll('#contact .info-item');
+            if (infoItems[0]) infoItems[0].innerHTML = `<i class="fas fa-envelope"></i><div><strong>${t.about.email}</strong><br>hristina.servini@gmail.com</div>`;
+            if (infoItems[1]) infoItems[1].innerHTML = `<i class="fas fa-phone"></i><div><strong>${t.about.phone}</strong><br>+389 75 557 165</div>`;
+            if (infoItems[2]) infoItems[2].innerHTML = `<i class="fas fa-map-marker-alt"></i><div><strong>${t.about.location}</strong><br>Битола, Македонија</div>`;
+            
+            document.querySelector('#nameInput').placeholder = t.contact.name;
+            document.querySelector('#emailInput').placeholder = t.contact.email;
+            document.querySelector('#subjectInput').placeholder = t.contact.subject;
+            document.querySelector('#messageInput').placeholder = t.contact.message;
+            document.querySelector('#contactForm button').textContent = t.contact.button;
+        }
+
+        function loadErasmusProjects() {
+            const container = document.getElementById('erasmus-container');
+            if(!container) return;
+            container.innerHTML = '';
+            erasmusData.forEach((p, index) => {
+                const col = document.createElement('div');
+                col.className = 'col-lg-4 col-md-6';
+                col.innerHTML = `
+                    <div class="erasmus-card">
+                        <div class="card-content">
+                            <h3>${p.name}</h3>
+                            <p class="country"><i class="fas fa-map-marker-alt"></i> ${p.country}</p>
+                            <p class="description">${p.desc}</p>
+                            <div class="card-footer">
+                                <span class="year">${p.year}</span>
+                                <button class="btn-youthpass" data-youthpass="${p.youthpass}" data-project="${p.name}">
+                                    <i class="fas fa-certificate"></i> Youthpass
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(col);
+            });
+            
+            document.querySelectorAll('.btn-youthpass').forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    const youthpassUrl = this.getAttribute('data-youthpass');
+                    const projectName = this.getAttribute('data-project');
+                    openYouthpassModal(youthpassUrl, projectName);
+                });
+            });
+        }
+
+        function openYouthpassModal(imageUrl, projectName) {
+            let modal = document.getElementById('youthpassModal');
+            if(modal) {
+                modal.remove();
+            }
+            
+            modal = document.createElement('div');
+            modal.id = 'youthpassModal';
+            modal.className = 'modal';
+            modal.innerHTML = `
+                <span class="modal-close">&times;</span>
+                <img class="modal-content" src="${imageUrl}" alt="Youthpass сертификат - ${projectName}">
+            `;
+            document.body.appendChild(modal);
+            modal.style.display = 'block';
+            
+            const closeBtn = modal.querySelector('.modal-close');
+            closeBtn.onclick = function() {
+                modal.style.display = 'none';
+                modal.remove();
+            };
+            modal.onclick = function(e) {
+                if(e.target === modal) {
+                    modal.style.display = 'none';
+                    modal.remove();
+                }
+            };
+            
+            document.addEventListener('keydown', function(e) {
+                if(e.key === 'Escape' && modal && modal.style.display === 'block') {
+                    modal.style.display = 'none';
+                    modal.remove();
+                }
+            });
+        }
+
+        loadErasmusProjects();
+
+        const texts = currentLang === 'mk' ? ["Front-End Developer", "Креативен веб-дизајнер", "Erasmus+ учесник", "Волонтер"] : ["Front-End Developer", "Creative Web Designer", "Erasmus+ Participant", "Volunteer"];
+        let textIndex = 0, charIndex = 0;
+        const typedElement = document.getElementById('typed-text');
+        function type() {
+            if(!typedElement) return;
+            if(charIndex < texts[textIndex].length) {
+                typedElement.innerHTML += texts[textIndex].charAt(charIndex);
+                charIndex++;
+                setTimeout(type, 100);
+            } else setTimeout(erase, 2000);
+        }
+        function erase() {
+            if(!typedElement) return;
+            if(charIndex > 0) {
+                typedElement.innerHTML = texts[textIndex].substring(0, charIndex-1);
+                charIndex--;
+                setTimeout(erase, 50);
+            } else { textIndex = (textIndex+1) % texts.length; setTimeout(type, 500); }
+        }
+        type();
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if(target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+            });
+        });
+
+        document.getElementById('contactForm')?.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert(currentLang === 'mk' ? 'Благодарам! Вашата порака е успешно испратена. 🌸' : 'Thank you! Your message has been sent successfully. 🌸');
+            e.target.reset();
+        });
+
+        document.getElementById('languageBtn')?.addEventListener('click', () => {
+            if(currentLang === 'mk') {
+                currentLang = 'en';
+                document.getElementById('languageBtn').innerHTML = '<i class="fas fa-globe"></i> МКД';
+                texts[0] = "Front-End Developer";
+                texts[1] = "Creative Web Designer";
+                texts[2] = "Erasmus+ Participant";
+                texts[3] = "Volunteer";
+            } else {
+                currentLang = 'mk';
+                document.getElementById('languageBtn').innerHTML = '<i class="fas fa-globe"></i> ENG';
+                texts[0] = "Front-End Developer";
+                texts[1] = "Креативен веб-дизајнер";
+                texts[2] = "Erasmus+ учесник";
+                texts[3] = "Волонтер";
+            }
+            translatePage();
+            // Рестартирај го typing анимацијата
+            textIndex = 0;
+            charIndex = 0;
+            typedElement.innerHTML = '';
+            type();
+        });
+    </script>
+</body>
+</html>
